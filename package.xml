@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>dr02_pro_inference</name>
+  <version>0.1.0</version>
+  <description>Synchronous 10-step OpenPI bimanual controller for the DR02 Pro robot.</description>
+  <maintainer email="hjr@example.com">hjr</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>drdds</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>libboost-system-dev</depend>
+  <build_depend>librealsense2-dev</build_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
