@@ -88,10 +88,11 @@ rs-enumerate-devices -s
 
 ## 编译
 
-把整个 `dr02_pro_inference` 目录复制到机器人，在已加载 ROS 2 和 `drdds` 环境的终端执行。
+把整个 `dr02-pro-pi05-inference` 仓库目录复制到机器人的用户主目录。
+ROS 2 包名为 `dr02_pro_inference`。在已加载 ROS 2 和 `drdds` 环境的终端执行以下命令。
 
 ```bash
-cd ~/dr02_pro_inference
+cd ~/dr02-pro-pi05-inference
 
 colcon build \
   --base-paths . \
@@ -187,7 +188,7 @@ ros2 run dr02_pro_inference inference \
 ZeroPos 后，在新终端加载同一个 ROS 环境并运行：
 
 ```bash
-cd ~/workspace/hjr/dr02_pro_inference
+cd ~/dr02-pro-pi05-inference
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 /usr/bin/python3 test/capture_zeropos_cameras.py

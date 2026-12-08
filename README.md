@@ -80,11 +80,12 @@ Save the file, then follow the build commands below.
 
 ## Build
 
-Copy the entire `dr02_pro_inference` directory to the robot. Run these commands in the
-terminal where you loaded the ROS 2 and `drdds` environment.
+Copy the entire `dr02-pro-pi05-inference` repository directory to the robot's home directory.
+The ROS 2 package is named `dr02_pro_inference`. Run these commands in the terminal where you
+loaded the ROS 2 and `drdds` environment.
 
 ```bash
-cd ~/dr02_pro_inference
+cd ~/dr02-pro-pi05-inference
 
 colcon build \
   --base-paths . \
@@ -180,7 +181,7 @@ These software safeguards do not replace the robot's physical emergency stop, SD
 While `inference` is running, it provides three read-only preview topics under `/dr02_pro_inference/` on demand. Images are not converted or published when there are no subscribers. After the robot enters ZeroPos, load the same ROS environment in a new terminal and run:
 
 ```bash
-cd ~/workspace/hjr/dr02_pro_inference
+cd ~/dr02-pro-pi05-inference
 source /opt/ros/humble/setup.bash
 source install/setup.bash
 /usr/bin/python3 test/capture_zeropos_cameras.py
